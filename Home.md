@@ -9,6 +9,8 @@ A lil blue guy the main repairer.
 
 There can be a captain that tells you where to look for issues to be repaired. Each repair area has a different little minigame, each repairing the hp of the vessel by a different amount.
 
+Game over = hp 0
+
 Being attacked will cause additional issues/events.
 
 Npcs that wander and stop to "work" on stuff to seem alive. And maybe some dialogue when you interact or run by them.
