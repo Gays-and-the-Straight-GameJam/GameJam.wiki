@@ -6,5 +6,13 @@ Hull - When attacked parts of it are torn/destroyed and you have to grab tools t
 
 Cafeteria - Fix coffee machine
 
+Cockpit - Choosing from several dialogue options to increase your standing with the captain.
+
+Turrets - Replenishing ammo with crates / wiring click and click to correct colors/shapes/something / another welding.
+
+Ecosphere - watering plants / replanting plants
+
+Cargo - Keeping inventory / wires / reorganizing
+
 
 
