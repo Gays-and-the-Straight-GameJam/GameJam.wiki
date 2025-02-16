@@ -7,7 +7,7 @@ Among us in nature, where the camera follows the main character looking for thin
 
 A lil blue guy the main repairer. 
 
-There can be a captain that tells you where to look for issues to be repaired. 
+There can be a captain that tells you where to look for issues to be repaired. Each repair area has a different little minigame, each repairing the hp of the vessel by a different amount.
 
 Being attacked will cause additional issues/events.
 
