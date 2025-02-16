@@ -12,3 +12,5 @@ There can be a captain that tells you where to look for issues to be repaired.
 Being attacked will cause additional issues/events.
 
 Npcs that wander and stop to "work" on stuff to seem alive. And maybe some dialogue when you interact or run by them.
+
+Maybe there's an intro cutscene where it takes the spaceship/station and it is initially attacked and the main character is tasked to fix it as a tutorial.
