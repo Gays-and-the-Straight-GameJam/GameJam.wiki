@@ -6,3 +6,7 @@ IDEA: Your character - this is on a spaceship - You are a mechanic - You have ke
 Among us in nature, where the camera follows the main character looking for things to fix within the spaceship/space station, at certain set points of interest.
 
 A lil blue guy the main repairer. 
+
+There can be a captain that tells you where to look for issues to be repaired. 
+
+Being attacked will cause additional issues/events.
