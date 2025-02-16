@@ -10,3 +10,5 @@ A lil blue guy the main repairer.
 There can be a captain that tells you where to look for issues to be repaired. 
 
 Being attacked will cause additional issues/events.
+
+Npcs that wander and stop to "work" on stuff to seem alive. And maybe some dialogue when you interact or run by them.
